@@ -8,6 +8,7 @@ Examples:
 - send an important mail
 - work on a car restoration
 - read a Book
+- buy christmas gift
 
 # Questions
 - How many kilometers did i ran ?
