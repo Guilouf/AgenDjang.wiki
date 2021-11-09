@@ -15,5 +15,7 @@ Here some examples:
 - buy Christmas gift
 
 ## Questions
+Tracking tasks help to have an insight of how we use our time. 
+These are some questions should be answered if we need:
 - How many kilometers did i ran ?
 - How many time did i spent reading war and peace ? How many time did i spent reading books ?
