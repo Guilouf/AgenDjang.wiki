@@ -1,6 +1,10 @@
 # General rules
 A task is meant to be "monolithic", and something we can do in less than a day, few hours at most.
-Examples:
+But there is also some cases when we do something, a project for example, that can't be done in a single day, but need several hours a day,
+for a month or more.
+Sometimes, there is no "end", like exercising, some tasks can be repetitive and "infinite" 
+
+Here some examples:
 - run few kilometers
 - work on a project
 - servicing a car
@@ -8,8 +12,8 @@ Examples:
 - send an important mail
 - work on a car restoration
 - read a Book
-- buy christmas gift
+- buy Christmas gift
 
-# Questions
+## Questions
 - How many kilometers did i ran ?
 - How many time did i spent reading war and peace ? How many time did i spent reading books ?
