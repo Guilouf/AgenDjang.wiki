@@ -11,7 +11,7 @@ Here some examples:
 - buy something on internet
 - send an important mail
 - work on a car restoration
-- read a Book
+- read a book
 - buy Christmas gift
 
 ## Questions
@@ -19,3 +19,14 @@ Tracking tasks help to have an insight of how we use our time.
 These are some questions should be answered if we need:
 - How many kilometers did i ran ?
 - How many time did i spent reading war and peace ? How many time did i spent reading books ?
+
+## Task categories
+- **repetitive tasks**:
+   - sports, running, doing push ups..
+- **rare tasks**: something you do once in a year, maybe less, but still repeatedly
+   - buy Christmas gift to your family
+- **followed tasks**: You can't do it all at once, but it have an end and can be finished after several sessions
+    - read a book
+    - restore a car
+- **One time tasks**: likely to be never done again, can be done in one go
+    - bring your dishwasher to the after-sales service
