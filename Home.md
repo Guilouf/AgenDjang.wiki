@@ -6,4 +6,5 @@ Examples:
 - servicing a car
 - buy something on internet
 - send an important mail
+- work on a car restoration
 
