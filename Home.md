@@ -13,18 +13,21 @@ Here some examples:
 - work on a car restoration
 - read a book
 - buy Christmas gift
+- bring your dishwasher to the after-sales service
 
 ## Questions
 Tracking tasks help to have an insight of how we use our time. 
 These are some questions should be answered if we need:
 - How many kilometers did i ran ?
 - How many time did i spent reading war and peace ? How many time did i spent reading books ?
+- how many time did i serviced a car ? How many time did i serviced my Land Rover ?
 
 ## Task categories
 - **repetitive tasks**:
    - sports, running, doing push ups..
 - **rare tasks**: something you do once in a year, maybe less, but still repeatedly
    - buy Christmas gift to your family
+   - servicing your car
 - **followed tasks**: You can't do it all at once, but it have an end and can be finished after several sessions
     - read a book
     - restore a car
