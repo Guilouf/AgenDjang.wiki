@@ -23,6 +23,7 @@ These are some questions should be answered if we need:
 - how many time did i serviced a car ? How many time did i serviced my Land Rover ?
 
 ## Task categories
+We can try to split tasks in these informal categories:
 - **repetitive tasks**:
    - sports, running, doing push ups..
 - **rare tasks**: something you do once in a year, maybe less, but still repeatedly
