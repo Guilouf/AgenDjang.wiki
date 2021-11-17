@@ -90,5 +90,5 @@ Tasks (cards) can be drag n dropped on the calendar, in the future or in the pas
 ### Pros
 - It's simpler, we remove the `DateRange` model
 
-# Cons
-- A task can no more be split into several period of time. Instead we have to create multiple tasks, and link them with tags
+### Cons
+- A task can no more be split into several period of time. Instead we have to create multiple tasks, and link them with tags.
