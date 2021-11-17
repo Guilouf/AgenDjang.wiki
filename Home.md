@@ -62,13 +62,17 @@ Tasks (cards) can be drag n dropped on the calendar, in the future or in the pas
 ### DateRange
 - `start_date`
 - `end_date`
-- `task_myset`: m2m to Task, but should be a foreign key
+- `task_myset`: m2m to Task, but should be a foreign key. It's just a "mirror" to task m2m.
 
 ### Tag
 - `name`
 - `description`
 
+### Pros
+- With DateRange a task can be splitted between uncontinous time intervals
 
+### Cons:
+- DateRanges can be orpheans when no tasks is linked to. Cascade delete no working because of stupid m2m, still task are never deleted yet but unlinked from dateranges.
 
 ## New version
 
