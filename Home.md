@@ -76,6 +76,16 @@ Tasks (cards) can be drag n dropped on the calendar, in the future or in the pas
 
 ## New version
 
-A task:
+### A task:
+ -  `name` and `description`
  - `start` and end `datetime` (a task can no more be split across several period of time. We can use instead tags or else to link tasks with each others)
- - can have multiple `tags`
+ - can have multiple `tags` (m2m)
+
+### A tag:
+- `name` and `description`
+
+### Pros
+- It's simpler, we remove the `DateRange` model
+
+# Cons
+- A task can no more be split into several period of time. Instead we have to create multiple tasks, and link them with tags
