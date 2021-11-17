@@ -14,6 +14,7 @@ Here some examples:
 - read a book
 - buy Christmas gift
 - bring your dishwasher to the after-sales service
+- going to the doctor
 
 ## Questions
 Tracking tasks help to have an insight of how we use our time. 
@@ -34,6 +35,8 @@ We can try to split tasks in these informal categories:
     - restore a car
 - **One time tasks**: likely to be never done again, can be done in one go
     - bring your dishwasher to the after-sales service
+- **Expected tasks**: They are linked to a specific date, and have to be visible in the calendar before done
+    - Going to the doctor's rendez vous the 10th of march
 
 # How
 ## How it's supposed to be used
