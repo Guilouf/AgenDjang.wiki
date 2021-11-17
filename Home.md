@@ -41,7 +41,9 @@ We can try to split tasks in these informal categories:
 # How
 ## How it's now supposed to be used
 Tasks are are cards on the side, regrouped into dropdown lists by tags. Tasks can have multiple tags and thus one task can be in multiple dropdows.
-Tasks (cards) can be drag n dropped on the calendar, in the future or in the past. 
+Tasks (cards) can be drag n dropped on the calendar, in the future or in the past. They then disappear from the tag list.
+- For repetitive tasks, they don't disappear from the tag list, they are instead copied into new tasks, in the calendar. They may change color from green
+to red if they were not copied in a "long" period of time.
 
 
 ## How it was supposed to be used
