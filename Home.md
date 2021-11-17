@@ -34,3 +34,11 @@ We can try to split tasks in these informal categories:
     - restore a car
 - **One time tasks**: likely to be never done again, can be done in one go
     - bring your dishwasher to the after-sales service
+
+# Data Model
+
+## For new version
+
+A task:
+ - `start` and end `datetime` (a task can no more be split across several period of time. We can use instead tags or else to link tasks with each others)
+ - can have multiple `tags`
