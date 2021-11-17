@@ -35,7 +35,7 @@ We can try to split tasks in these informal categories:
 - **One time tasks**: likely to be never done again, can be done in one go
     - bring your dishwasher to the after-sales service
 
-# How its supposed to be used
+# How it's supposed to be used
 Ah...
 
 # Data Model
