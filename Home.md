@@ -47,7 +47,30 @@ Tasks (cards) can be drag n dropped on the calendar, in the future or in the pas
 
 # Data Model
 
-## For new version
+## Old version
+
+### A task:
+- linked to one or several `daterange` (m2m!)
+- linked to one or several `tag` 
+- `name` and `description`
+- `done` flag: When true, task is removed from the tag list
+- `archived` flag: When true, task is hidden from every where. Almost a delete
+
+### A Sheduled Task:
+- `many_tasks`: regroups tasks
+
+### DateRange
+- `start_date`
+- `end_date`
+- `task_myset`: m2m to Task, but should be a foreign key
+
+### Tag
+- `name`
+- `description`
+
+
+
+## New version
 
 A task:
  - `start` and end `datetime` (a task can no more be split across several period of time. We can use instead tags or else to link tasks with each others)
