@@ -39,7 +39,7 @@ We can try to split tasks in these informal categories:
     - Going to the doctor's rendez vous the 10th of march
 
 # How
-## How it's supposed to be used
+## How it's now supposed to be used
 Tasks are are cards on the side, regrouped into dropdown lists by tags. Tasks can have multiple tags and thus one task can be in multiple dropdows.
 Tasks (cards) can be drag n dropped on the calendar, in the future or in the past. 
 
