@@ -1,5 +1,5 @@
 # General rules
-A task is meant to be "monolithic", and something we can do in less than a day, few hours at most.
+A task is meant to be "atomic", and something we can do in less than a day, few hours at most.
 But there is also some cases when we do something, a project for example, that can't be done in a single day, but needs several hours a day,
 for a month or more.
 Sometimes, there is no "end", like exercising, these tasks can be repetitive and "infinite" 
